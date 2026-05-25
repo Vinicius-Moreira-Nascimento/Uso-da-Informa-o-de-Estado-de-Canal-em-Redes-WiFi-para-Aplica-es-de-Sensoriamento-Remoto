@@ -1,0 +1,1 @@
+# Uso-da-Informa-o-de-Estado-de-Canal-em-Redes-WiFi-para-Aplica-es-de-Sensoriamento-Remoto
